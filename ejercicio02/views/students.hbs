@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lista de Estudiantes</title>
+  </head>
+  <body>
+    <h1>Estudiantes</h1>
+    <ul>
+      {{#each students}}
+        <li>
+          {{inc @index}}. {{nombre}} - Nota: {{nota}}
+          {{#if destacado}}
+            ⭐
+          {{/if}}
+        </li>
+      {{/each}}
+    </ul>
+    <a href="/">Volver al inicio</a>
+  </body>
+</html>
